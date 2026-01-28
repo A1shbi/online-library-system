@@ -16,18 +16,26 @@
     <groupId>com.example</groupId>
     <artifactId>online-library-system</artifactId>
     <version>0.0.1-SNAPSHOT</version>
-    <name>online-library-system</name>
-    <description>Online Library System</description>
 
     <properties>
         <java.version>17</java.version>
     </properties>
 
     <dependencies>
+
+        <!-- Web -->
         <dependency>
             <groupId>org.springframework.boot</groupId>
             <artifactId>spring-boot-starter-web</artifactId>
         </dependency>
+
+        <!-- TESTING (МІНЕ ОСЫ ЖЕТІСПЕГЕН) -->
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-test</artifactId>
+            <scope>test</scope>
+        </dependency>
+
     </dependencies>
 
     <build>
